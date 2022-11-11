@@ -45,3 +45,17 @@ _./src/examnples/00-example-basic/package.json_
   }
 ```
 
+Now you can just install the packages for that example and execute an start:
+
+```bash
+cd examples/00-example-basic
+```
+
+```bash
+npm install
+```
+
+```bash
+npm start
+```
+
